@@ -18,8 +18,8 @@ At the conclusion of this tutorial, you’ll accomplish the following:
 <aside>
 💡 Currently, Okendo widgets are server components only. If you want to use them within a client component, you must pass the widget 
 components as props to your client component. Widget components can be used directly in a server component.
-[Learn More Here](https://shopify.dev/api/hydrogen/components#customizing-hydrogen-components)
 </aside>
+[Learn More About Component Architecture Here](https://shopify.dev/api/hydrogen/components#customizing-hydrogen-components)
 
 ## Step 1: Add Reviews Widget and Star Ratings to a product page
 
