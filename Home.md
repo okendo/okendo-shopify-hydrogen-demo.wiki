@@ -1,5 +1,5 @@
 <p align="center">
-    <a href="https://www.okendo.io"><img src="https://www.okendo.io/images/logo-okendo.svg" width="300" alt="Okendo"/></a>
+    <a href="https://www.okendo.io"><img src="https://user-images.githubusercontent.com/1916426/175036075-e893bb74-de0f-45d2-8870-cb18a1961afc.svg" width="300" alt="Okendo"/></a>
 </p>
 
 ***
