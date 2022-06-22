@@ -1,5 +1,3 @@
-# Okendo Shopify Hydrogen - Tutorial
-
 <aside>
 ℹ️ This tutorial uses the default Shopify Hydrogen app. Click [here](https://shopify.dev/custom-storefronts/hydrogen/getting-started/create) to learn how to create the default Hydrogen app.
 
