@@ -23,3 +23,4 @@ The purpose of this library is for a Hydrogen-based React Shopify storefront to 
 
 1. [Tutorial](https://github.com/okendo/okendo-shopify-hydrogen-demo/wiki/Okendo-Shopify-Hydrogen---Tutorial)
 2. [Okendo Shopify Hydrogen Components](https://www.npmjs.com/package/@okendo/shopify-hydrogen)
+3. [Licensing](https://github.com/okendo/okendo-shopify-hydrogen-demo/wiki/Okendo-Hydrogen-React-Components---LICENSE)
