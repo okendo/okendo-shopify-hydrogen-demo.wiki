@@ -28,7 +28,7 @@ components as props to your client component. Widget components can be used dire
 2. Add `<OkendoStarRating productId={product.id} />` and `<OkendoReviewsWidget productId={product.id} />` (highlighted below) where you would like the Star Rating and Reviews Widget to appear on your product page.
     
     ```tsx
-    **/* products/[handle].server.tsx */**
+    /* products/[handle].server.tsx */
     import { OkendoReviewsWidget, OkendoStarRating } from '@okendo/shopify-hydrogen';
     
     export default function Product() {
@@ -57,7 +57,7 @@ components as props to your client component. Widget components can be used dire
                         <Text className={'opacity-50 font-medium'}>{vendor}</Text>
                       )}
                     </div>
-                    **<OkendoStarRating productId={product.id} />**
+                    <OkendoStarRating productId={product.id} />
                     <ProductForm />
                     <div className="grid gap-4 py-4">
                       {description && (
@@ -86,7 +86,7 @@ components as props to your client component. Widget components can be used dire
               </div>
             </Section>
             <Suspense>
-              **<OkendoReviewsWidget productId={product.id} />**
+              <OkendoReviewsWidget productId={product.id} />
             </Suspense>
             <Suspense>
               <ProductSwimlane title="Related Products" data={id} />
@@ -129,7 +129,7 @@ export default function Homepage() {
         title="Collections"
       />
       {tertiaryHero && <Hero {...tertiaryHero} />}
-		  **<OkendoReviewsWidget />**
+		  <OkendoReviewsWidget />
     </Layout>
   );
 }
