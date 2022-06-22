@@ -16,8 +16,9 @@ At the conclusion of this tutorial, you’ll accomplish the following:
 - You have [installed Okendo Shopify Hydrogen](https://www.npmjs.com/package/@okendo/shopify-hydrogen)
 
 <aside>
-💡 Currently, Okendo widgets are server components only. If you want to use them within a client component, you must pass the widget components as props to your client component. Widget components can be used directly in a server component. **[Learn more here](https://shopify.dev/api/hydrogen/components#customizing-hydrogen-components)**.
-
+💡 Currently, Okendo widgets are server components only. If you want to use them within a client component, you must pass the widget 
+components as props to your client component. Widget components can be used directly in a server component.
+[Learn More Here](https://shopify.dev/api/hydrogen/components#customizing-hydrogen-components)
 </aside>
 
 ## Step 1: Add Reviews Widget and Star Ratings to a product page
