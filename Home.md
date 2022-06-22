@@ -7,7 +7,7 @@
 <p align="center">
     <a href="https://www.npmjs.com/package/@okendo/shopify-hydrogen"><img src="https://img.shields.io/npm/v/@okendo/shopify-hydrogen.svg?sanitize=true" alt="Version"></a>
     <a href="https://github.com/okendo/okendo-shopify-hydrogen-demo/wiki/Okendo-Hydrogen-React-Components---LICENSE"><img src="https://img.shields.io/npm/l/@okendo/shopify-hydrogen.svg?sanitize=true&v=1" alt="License"></a>
-    <a href="https://npmcharts.com/compare/@okendo/shopify-hydrogen?minimal=true"><img src="https://img.shields.io/npm/dm/@okendo/shopify-hydrogen.svg?sanitize=true" alt="Downloads"></a>
+    <a href="https://npmcharts.com/compare/@okendo/shopify-hydrogen?minimal=true&v=1"><img src="https://img.shields.io/npm/dm/@okendo/shopify-hydrogen.svg?sanitize=true" alt="Downloads"></a>
  </p>
 
 ***
