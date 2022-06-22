@@ -129,7 +129,7 @@ export default function Homepage() {
         title="Collections"
       />
       {tertiaryHero && <Hero {...tertiaryHero} />}
-		  <OkendoReviewsWidget />
+      <OkendoReviewsWidget />
     </Layout>
   );
 }
