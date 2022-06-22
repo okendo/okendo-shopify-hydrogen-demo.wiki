@@ -1,9 +1,11 @@
-<aside>
+***
+
 ℹ️ This tutorial uses the default Shopify Hydrogen app. Click [here](https://shopify.dev/custom-storefronts/hydrogen/getting-started/create) to learn how to create the default Hydrogen app.
 
-</aside>
+***
 
-### What you’ll achieve
+
+## What you’ll achieve
 
 At the conclusion of this tutorial, you’ll accomplish the following:
 
@@ -15,12 +17,14 @@ At the conclusion of this tutorial, you’ll accomplish the following:
 - You must use the Shopify Hydrogen [demo app](https://shopify.dev/custom-storefronts/hydrogen/getting-started/create)
 - You have [installed Okendo Shopify Hydrogen](https://www.npmjs.com/package/@okendo/shopify-hydrogen)
 
-<aside>
+***
+
 💡 Currently, Okendo widgets are server components only. If you want to use them within a client component, you must pass the widget 
 components as props to your client component. Widget components can be used directly in a server component.
-</aside>
 
 [Learn More About Component Architecture Here](https://shopify.dev/api/hydrogen/components#customizing-hydrogen-components)
+
+***
 
 ## Step 1: Add Reviews Widget and Star Ratings to a product page
 
@@ -32,10 +36,10 @@ components as props to your client component. Widget components can be used dire
     import { OkendoReviewsWidget, OkendoStarRating } from '@okendo/shopify-hydrogen';
     
     export default function Product() {
-    
-    	...
-    
-    return (
+
+      ...
+
+      return (
         <Layout>
           <Suspense>
             <Seo type="product" data={product} />
@@ -103,12 +107,12 @@ components as props to your client component. Widget components can be used dire
 Open **index.server.tsx** and add `<OkendoReviewsWidget />` (highlighted below) where you want the Reviews Widget to appear (this will show reviews for all products).
 
 ```tsx
-/* **index.server.tsx */**
+/* **index.server.tsx */
 import { OkendoReviewsWidget } from '@okendo/shopify-hydrogen';
 
 export default function Homepage() {
 
-	**...**
+  ...
 
   return (
     <Layout>
