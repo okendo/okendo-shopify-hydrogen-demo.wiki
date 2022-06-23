@@ -29,11 +29,11 @@ components as props to your client component. Widget components can be used dire
 ## Step 1: Add Reviews Widget and Star Ratings to a product page
 
 1. Open **products/[handle].server.tsx** and import `OkendoReviewsWidget` and `OkendoStarRating`.
-2. Add `<OkendoStarRating productId={product.id} />` and `<OkendoReviewsWidget productId={product.id} />` (highlighted below) where you would like the Star Rating and Reviews Widget to appear on your product page.
+2. Add `<OkendoStarRating productId={product.id} />` and `<OkendoReviewsWidget productId={product.id} />` where you would like the Star Rating and Reviews Widget to appear on your product page.
     
     ```tsx
     /* products/[handle].server.tsx */
-    **import { OkendoReviewsWidget, OkendoStarRating } from '@okendo/shopify-hydrogen';**
+    import { OkendoReviewsWidget, OkendoStarRating } from '@okendo/shopify-hydrogen';
     
     export default function Product() {
 
@@ -90,7 +90,7 @@ components as props to your client component. Widget components can be used dire
               </div>
             </Section>
             <Suspense>
-              **<OkendoReviewsWidget productId={product.id} />**
+              <OkendoReviewsWidget productId={product.id} />
             </Suspense>
             <Suspense>
               **<ProductSwimlane title="Related Products" data={id} />**
@@ -105,11 +105,11 @@ components as props to your client component. Widget components can be used dire
 ## Step 2: Add Reviews Widget to a homepage
 
 1. Open **index.server.tsx** and import `OkendoReviewsWidget`.
-2. Add `<OkendoReviewsWidget />` (highlighted below) where you want the Reviews Widget to appear (this will show reviews for all products).
+2. Add `<OkendoReviewsWidget />` where you want the Reviews Widget to appear (this will show reviews for all products).
 
 ```tsx
-/* **index.server.tsx */
-**import { OkendoReviewsWidget } from '@okendo/shopify-hydrogen';**
+/* index.server.tsx */
+import { OkendoReviewsWidget } from '@okendo/shopify-hydrogen';
 
 export default function Homepage() {
 
@@ -134,7 +134,7 @@ export default function Homepage() {
         title="Collections"
       />
       {tertiaryHero && <Hero {...tertiaryHero} />}
-      **<OkendoReviewsWidget />**
+      <OkendoReviewsWidget />
     </Layout>
   );
 }
