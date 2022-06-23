@@ -1,5 +1,3 @@
-# Configure Shopify Storefront
-
 ### Overview
 
 To connect your Hydrogen app to your Shopify storefront, you need to update the configuration in `hydrogen.config.js`.
