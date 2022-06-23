@@ -33,7 +33,7 @@ components as props to your client component. Widget components can be used dire
     
     ```tsx
     /* products/[handle].server.tsx */
-    import { OkendoReviewsWidget, OkendoStarRating } from '@okendo/shopify-hydrogen';
+    **import { OkendoReviewsWidget, OkendoStarRating } from '@okendo/shopify-hydrogen';**
     
     export default function Product() {
 
@@ -90,10 +90,10 @@ components as props to your client component. Widget components can be used dire
               </div>
             </Section>
             <Suspense>
-              <OkendoReviewsWidget productId={product.id} />
+              **<OkendoReviewsWidget productId={product.id} />**
             </Suspense>
             <Suspense>
-              <ProductSwimlane title="Related Products" data={id} />
+              **<ProductSwimlane title="Related Products" data={id} />**
             </Suspense>
           </ProductOptionsProvider>
         </Layout>
@@ -104,11 +104,12 @@ components as props to your client component. Widget components can be used dire
 
 ## Step 2: Add Reviews Widget to a homepage
 
-Open **index.server.tsx** and add `<OkendoReviewsWidget />` (highlighted below) where you want the Reviews Widget to appear (this will show reviews for all products).
+1. Open **index.server.tsx** and import `OkendoReviewsWidget`.
+2. Add `<OkendoReviewsWidget />` (highlighted below) where you want the Reviews Widget to appear (this will show reviews for all products).
 
 ```tsx
 /* **index.server.tsx */
-import { OkendoReviewsWidget } from '@okendo/shopify-hydrogen';
+**import { OkendoReviewsWidget } from '@okendo/shopify-hydrogen';**
 
 export default function Homepage() {
 
@@ -133,7 +134,7 @@ export default function Homepage() {
         title="Collections"
       />
       {tertiaryHero && <Hero {...tertiaryHero} />}
-      <OkendoReviewsWidget />
+      **<OkendoReviewsWidget />**
     </Layout>
   );
 }
