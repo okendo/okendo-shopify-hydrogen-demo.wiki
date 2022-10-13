@@ -18,7 +18,7 @@ To start off with, you will need to create a custom app in your Shopify store ad
 <img width="636" alt="Untitled" src="https://user-images.githubusercontent.com/1916426/175245295-8e51e104-4fd4-4979-8987-41f56b69eb43.png">
 
     
-8. Under **API credentials** tab, on the **Access tokens** panel, click **Install app**.
+8. Click Save. Then under **API credentials** tab, on the **Access tokens** panel, click **Install app**.
 9. In the modal window, click **Install**.
 10. Copy the **Storefront access token.**
 
