@@ -1,5 +1,5 @@
 <p align="center">
-    <a href="https://www.okendo.io"><img src="https://user-images.githubusercontent.com/1916426/175036075-e893bb74-de0f-45d2-8870-cb18a1961afc.svg" width="300" alt="Okendo"/></a>
+    <a href="https://www.okendo.io"><img src="https://www.okendo.io/wp-content/uploads/2022/09/okendo-logo.svg" width="300" alt="Okendo"/></a>
 </p>
 
 ***
@@ -25,3 +25,12 @@ The purpose of this library is for a Hydrogen-based React Shopify storefront to 
 2. [Okendo Shopify Hydrogen Components](https://www.npmjs.com/package/@okendo/shopify-hydrogen)
 3. [Licensing](https://github.com/okendo/okendo-shopify-hydrogen-demo/wiki/Okendo-Hydrogen-React-Components---LICENSE)
 4. [Questions / Support?](mailto:support@okendo.io?Subject=Shopify%20Hydrogen)
+
+***
+# Hydrogen Public Developer Documentation:
+## Hydrogen tutorials:
+1. [Create a custom storefront with Hydrogen](https://shopify.dev/custom-storefronts/hydrogen/getting-started/create)
+2. [Customize a storefront with Hydrogen](https://shopify.dev/custom-storefronts/hydrogen/getting-started/start-building)
+3. [Build product pages](https://shopify.dev/custom-storefronts/hydrogen/getting-started/product-pages)
+4. [Hydrogen conceptual docs](https://shopify.dev/custom-storefronts/hydrogen)
+5. [Hydrogen reference docs](https://shopify.dev/api/hydrogen)
