@@ -1,5 +1,8 @@
 <p align="center">
-    <a href="https://www.okendo.io"><img src="https://www.okendo.io/wp-content/uploads/2022/09/okendo-logo.svg" width="300" alt="Okendo"/></a>
+    <a href="https://www.okendo.io" target="_blank"><img src="https://www.okendo.io/wp-content/uploads/2022/09/okendo-logo.svg" width="300" alt="Okendo"/></a>
+</p>
+<p align="center">
+<a href="https://hydrogen.shopify.dev/" target="_blank"><img src="https://github.com/okendo/okendo-shopify-hydrogen-demo/assets/1916426/d0c82149-7f96-4cbb-b9aa-a464a0e2e640" width="300" alt="Shopify Hydrogen"/></a>
 </p>
 
 ***
