@@ -16,6 +16,8 @@
 
 Okendo Shopify Hydrogen is a React component library to be used in Shopify Hydrogen apps. This utilizes [Shopify’s Hydrogen framework](https://shopify.dev/custom-storefronts/hydrogen/framework) which is used to create custom storefronts using both server-side rendered and client-side rendered React components.
 
+Okendo supports Shopify's Hydrogen 2 - Remix Edition and Hydrogen 1. The goal of our integration is to seamlessly integrate with your engineering workflow for Hydrogen in the form of an [NPM package](https://www.npmjs.com/package/@okendo/shopify-hydrogen).
+
 The purpose of this library is for a Hydrogen-based React Shopify storefront to import this library so that the Okendo Reviews List and Okendo Star Ratings components can be rendered within their React application, providing [Okendo’s reviews display functionality](https://www.okendo.io/blog/widget-plus/).
 
 ***
